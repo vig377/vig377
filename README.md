@@ -83,11 +83,11 @@ NMAM Institute of Technology (NMAMIT), Nitte, Karnataka, India.
 ---
 
 
-
 ## 🤝 Connect With Me
 
-- GitHub: [@vig377](https://github.com/vig377)
-- Portfolio: [vig377.github.io](https://vig377.github.io)
+- 💻 GitHub: [@vig377](https://github.com/vig377)
+- 🌐 Portfolio: [vig377.github.io](https://vig377.github.io)
+- 💼 LinkedIn: [C Vignesh](https://www.linkedin.com/in/c-vignesh-a3b59324b/)
 
 ---
 
