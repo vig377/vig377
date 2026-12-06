@@ -82,13 +82,7 @@ NMAM Institute of Technology (NMAMIT), Nitte, Karnataka, India.
 
 ---
 
-## 📊 GitHub Statistics
 
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=vig377&show_icons=true&theme=tokyonight&hide_border=true)
-
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=vig377&layout=compact&theme=tokyonight&hide_border=true)
-
----
 
 ## 🤝 Connect With Me
 
